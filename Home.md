@@ -1,18 +1,8 @@
 Welcome to the sazinsamin.github.io wiki!
 <!DOCTYPE html>
-<html>
-    <style>
-        h1{
-            color: blue;
-            background-color: blueviolet;
-        }
-        body{
-            color: brown;
-            background-color: chocolate;
-        }
-    </style>
+
 <h1>Assalamu Alaikum</h1>
-<h2>Sazin Reshed Samin</h2>
+<h2>I am Sazin Reshed Samin</h2>
 <body>
     I am a science, machine learning and artificial intellegence student
 </body>
